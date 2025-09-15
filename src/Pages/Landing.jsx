@@ -216,7 +216,7 @@ const LandingContent = () => {
                 className="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start"
               >
                 {/* New User */}
-                <Link to={createPageUrl('Register')}>
+                <Link to={createPageUrl("Register")}>
                   <motion.div whileHover={{ scale: 1.05 }} whileTap={{ scale: 0.95 }}>
                     <Button
                       size="lg"
@@ -254,6 +254,8 @@ const LandingContent = () => {
                     <ArrowRight className="w-4 h-4 ml-2 transition-transform group-hover:translate-x-1" />
                   </Button>
                 </Link>
+
+
               </motion.div>
 
 

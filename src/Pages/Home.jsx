@@ -152,7 +152,7 @@ const HomeContent = () => {
                         </div>
 
                         {/* Desktop Menu */}
-                        <ul className="hidden md:flex gap-10 text-base items-center pl-12">
+                        <ul className="hidden md:flex gap-10 text-base items-center pl-96">
                             {["Home", "Features", "How-We-Work", "Solutions", "Contact"].map(
                                 (item, idx) => (
                                     <li key={idx}>
@@ -179,9 +179,8 @@ const HomeContent = () => {
 
                     {/* Right side: Theme toggle + buttons */}
                     <div className="hidden md:flex items-center gap-3 ml-auto">
-                        {user ? (
+                        {/* {user ? (
                             <div className="relative">
-                                {/* User button */}
                                 <button
                                     onClick={() => setDropdownOpen(!dropdownOpen)}
                                     className="px-4 py-2 rounded-full bg-indigo-500 text-white"
@@ -189,7 +188,6 @@ const HomeContent = () => {
                                     {user.displayName || user.email}
                                 </button>
 
-                                {/* Dropdown */}
                                 {dropdownOpen && (
                                     <div className="absolute right-0 mt-2 w-40 bg-white dark:bg-slate-800 rounded-lg shadow-lg">
                                         <button
@@ -223,7 +221,7 @@ const HomeContent = () => {
                                     </Button>
                                 </Link>
                             </>
-                        )}
+                        )} */}
                         <ThemeToggle />
                     </div>
 

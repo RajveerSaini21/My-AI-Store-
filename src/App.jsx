@@ -17,11 +17,11 @@ function App() {
     <ThemeProvider>
       <Router>
         <Routes>
-          <Route path="/" element={<Landing />} />
+          <Route path="/Landing" element={<Landing />} />
           <Route path="/Register" element={<Register />} />
           <Route path="/Verification" element={<Verification />} />
           <Route path="/Login" element={<Login />} />
-          <Route path="Home" element={<Home />} />
+          <Route path="/" element={<Home />} />
           <Route path="Contact" element={< ContactUsPage/>} />
           <Route path="Price" element={< Price/>} />
           <Route path="Privacy" element={< PrivacyPolicy/>} />
